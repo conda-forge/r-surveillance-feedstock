@@ -1,4 +1,4 @@
-{% set version = "1.26.1" %}
+{% set version = "1.27.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/surveillance_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/surveillance/surveillance_{{ version }}.tar.gz
-  sha256: db94d0e8270a5e625b31fabfd5ad989c81749c0e0bf204577568fea62426b3ee
+  sha256: f2147b19e4f5ef0b1626571d2eec833756d10ba42a1d99664a950d2365c7ec81
 
 build:
   number: 0
