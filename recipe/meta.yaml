@@ -3,7 +3,7 @@
 
 package:
   name: r-surveillance
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f2147b19e4f5ef0b1626571d2eec833756d10ba42a1d99664a950d2365c7ec81
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
